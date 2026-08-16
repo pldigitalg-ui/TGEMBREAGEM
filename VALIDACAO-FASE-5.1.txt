@@ -1,0 +1,30 @@
+VALIDAÇÃO — TG PL GESTOR MECÂNICA FASE 5.1
+
+Verificações estáticas executadas:
+- oficina.js: node --check OK
+- site.js: node --check OK
+- agenda-core.js: node --check OK
+- agenda-site.js: node --check OK
+- mecanica-agenda-config.js: node --check OK
+- sw.js: node --check OK
+- manifest.webmanifest: JSON válido
+- referências locais principais conferidas
+- integridade do ZIP conferida antes da entrega
+
+REGRAS REVISADAS:
+- Administrador principal Tiago criado.
+- Cliente + veículo obrigatórios no mesmo cadastro.
+- Múltiplos veículos/frota suportados.
+- Funcionário sem Caixa geral/Relatórios/Administração.
+- Funcionário pode receber OS e imprimir comprovante.
+- Turno por usuário com fechamento salvo e impressão.
+- Novo turno não herda vendas do turno anterior.
+- Virada do dia encerra turno antigo automaticamente.
+- Estoque baixado somente no recebimento da OS.
+- Página protegida contra falha silenciosa: erro de renderização mostra aviso, em vez de tela vazia.
+
+LIMITES DESTA FASE:
+- Persistência ainda é localStorage do navegador.
+- Senhas ainda são locais para teste; autenticação segura será feita no Supabase.
+- Sem sincronização entre computadores/celulares até a próxima fase.
+- Impressão é OS/comprovante; não é documento fiscal eletrônico.

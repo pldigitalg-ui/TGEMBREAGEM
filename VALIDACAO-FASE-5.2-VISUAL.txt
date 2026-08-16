@@ -1,0 +1,17 @@
+VALIDAÇÃO — FASE 5.2 VISUAL PREMIUM
+
+- site.js: node --check OK
+- site-config.js: node --check OK
+- agenda-site.js: node --check OK
+- agenda-core.js: node --check OK
+- oficina.js: node --check OK
+- manifest.webmanifest: JSON válido
+- referências locais dos HTMLs: nenhuma quebrada
+- placeholders antigos de telefone/endereço/foto: removidos
+- imagens automotivas locais: 7 arquivos WebP
+- sistema.html: SHA-256 idêntico à Fase 5.1
+- oficina.js: SHA-256 idêntico à Fase 5.1
+- oficina.css: SHA-256 idêntico à Fase 5.1
+- agenda-core.js: SHA-256 idêntico à Fase 5.1
+
+Esta fase altera o visual público, não o motor operacional do sistema.

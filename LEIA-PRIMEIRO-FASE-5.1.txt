@@ -1,0 +1,76 @@
+TG EMBREAGEM E SUSPENSÃO — PL GESTOR MECÂNICA
+FASE 5.1 — OPERAÇÃO LOCAL POR LOJA, USUÁRIOS E TURNOS
+
+ACESSO PRINCIPAL
+Usuário: tiago
+Senha: 22550126
+Perfil: Administrador principal
+
+IMPORTANTE PARA TESTAR NO XAMPP
+1. Extraia a pasta para C:\xampp\htdocs\mecanica
+2. Inicie o Apache no XAMPP.
+3. Abra no navegador: http://localhost/mecanica/
+4. Para ir direto à loja: http://localhost/mecanica/sistema.html
+
+Não abra pelo caminho C:\xampp\htdocs\mecanica\sistema.html / file:// se quiser testar o PWA.
+
+O QUE MUDOU
+- Cliente e veículo agora são cadastrados juntos.
+- É obrigatório cadastrar pelo menos um veículo com o novo cliente.
+- Um cliente pode possuir vários carros.
+- Cadastro pode ser marcado como Empresa / Frota.
+- A página Veículos não fica mais separada no menu principal.
+- Busca global continua localizando placa, cliente e OS.
+
+USUÁRIOS
+- ADMIN: acesso completo.
+- FUNCIONÁRIO: clientes/veículos, OS, recebimento/comprovante, agenda, peças/estoque e Meu Turno.
+- Somente ADMIN vê Caixa geral, Relatórios, Serviços/Preços e Administração.
+- Somente ADMIN cadastra ou desativa usuários.
+- Tiago é o administrador principal e não pode ser rebaixado/desativado nesta fase.
+
+MEU TURNO
+- Só existe um turno aberto por vez na loja.
+- Cada venda recebida fica ligada ao usuário e ao turno.
+- O funcionário vê apenas as vendas do turno atual.
+- Ao fechar: salva quantidade de vendas, valor total, horário e conferência do dinheiro.
+- Há opção SALVAR E IMPRIMIR o fechamento em 58 mm.
+- Um novo turno começa zerado, mesmo no mesmo dia.
+- Se um turno ficar aberto e virar o dia, o sistema encerra o turno antigo automaticamente ao reabrir.
+- O administrador consulta os fechamentos anteriores na Administração.
+
+ORDEM DE SERVIÇO
+- Cliente + veículo.
+- Serviço cadastrado com valor padrão.
+- Peças vinculadas ao estoque.
+- Assinatura do cliente e da oficina.
+- Funcionário não altera preço/desconto; usa preço padrão cadastrado pelo administrador.
+- Qualquer usuário operacional pode receber uma OS, desde que o próprio turno esteja aberto.
+- Depois do recebimento, o sistema oferece impressão A4 ou 58 mm.
+- Recebimento baixa estoque uma única vez e grava quem recebeu.
+
+CAIXA E RELATÓRIOS
+- Caixa geral e relatórios são exclusivos do administrador.
+- PIX/cartão/transferência contam no faturamento, mas não aumentam dinheiro físico.
+- Retirada/sangria reduz dinheiro físico sem virar despesa operacional.
+- Compra de estoque fica separada da margem operacional.
+
+ADMINISTRAÇÃO
+- Cadastro de funcionários e administradores.
+- Ativar/desativar acessos.
+- Backup/restauração local.
+- Trilha de auditoria.
+- Histórico dos fechamentos de turno.
+- Paleta de cores do sistema:
+  Executivo azul / Midnight / Grafite / Prata.
+
+SITE PÚBLICO
+- Tipografia inicial reforçada.
+- Slides continuam automáticos.
+- Transições do hero foram aprimoradas.
+- Movimento cromado e animações leves.
+- Elementos aparecem suavemente conforme a rolagem.
+
+DADOS
+Esta fase ainda usa armazenamento local do navegador. Usuários em outro computador NÃO compartilham dados ainda.
+A próxima etapa será substituir essa persistência local pelo Supabase exclusivo da Mecânica.

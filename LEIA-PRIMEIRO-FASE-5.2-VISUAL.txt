@@ -1,0 +1,45 @@
+TG EMBREAGEM E SUSPENSÃO — FASE 5.2 VISUAL PREMIUM
+
+OBJETIVO DESTA FASE
+- Alterar somente o site público e seus assets visuais.
+- Preservar integralmente a lógica do sistema interno da Fase 5.1.
+- Aplicar a direção visual aprovada: branco neve + prata + navy/preto técnico + azul TG.
+- Deixar imagens automotivas dentro do próprio projeto.
+
+DADOS CONFIGURADOS
+WhatsApp: (31) 98359-8863
+Endereço: Rua Otávio Tarquino de Souza, 218
+Referência: Na pracinha do Tupi A
+Cidade: Belo Horizonte - MG
+
+PÁGINAS VISUAIS REFEITAS
+- index.html
+- servicos.html
+- empresa.html
+- contato.html
+- agendar.html
+- acompanhar.html
+- site.css
+- site.js
+- site-config.js
+
+IMAGENS LOCAIS
+assets/images/hero-tg.webp
+assets/images/embreagem.webp
+assets/images/suspensao.webp
+assets/images/diagnostico.webp
+assets/images/oficina-01.webp
+assets/images/oficina-02.webp
+assets/images/oficina-03.webp
+
+SISTEMA INTERNO
+sistema.html, oficina.js, oficina.css e as regras operacionais não foram alterados nesta fase.
+
+TESTE COM XAMPP
+1. Copie a pasta para C:\xampp\htdocs\mecanica
+2. Inicie o Apache.
+3. Abra http://localhost/mecanica/
+4. Use Ctrl+F5 se o navegador ainda mostrar a versão anterior.
+
+IMPORTANTE
+O Service Worker foi atualizado para o cache tg-mecanica-v5-2-visual. Se uma versão antiga persistir, Ctrl+F5 ou limpe os dados do site localhost/mecanica.
